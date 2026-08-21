@@ -1,0 +1,555 @@
+/* -------------------------
+   GENERAL
+------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f9f2;
+    color: #263326;
+}
+
+
+/* -------------------------
+   NAVIGATION
+------------------------- */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: #263326;
+}
+
+nav a:hover {
+    color: #6c9b68;
+}
+
+
+/* -------------------------
+   HERO
+------------------------- */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+
+/* -------------------------
+   WORD CARD
+------------------------- */
+
+.word-card {
+    width: 500px;
+    max-width: calc(100% - 30px);
+    margin: 20px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.word-card h1 {
+    font-size: 40px;
+    overflow-wrap: anywhere;
+}
+
+.word-card p {
+    line-height: 1.6;
+}
+
+.word-number {
+    color: #789078;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* -------------------------
+   BUTTONS
+------------------------- */
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* Save */
+
+#saveButton {
+    background-color: #dcebd6;
+    color: #263326;
+}
+
+#saveButton:hover {
+    background-color: #c9dfc1;
+}
+
+
+/* -------------------------
+   WORD NAVIGATION
+------------------------- */
+
+.word-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.word-navigation button {
+    background-color: #e8f1e4;
+    color: #263326;
+}
+
+.word-navigation button:hover {
+    background-color: #d5e5cf;
+}
+
+.word-navigation button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* -------------------------
+   MY WORDS
+------------------------- */
+
+.my-words {
+    width: 500px;
+    max-width: calc(100% - 30px);
+    margin: 50px auto;
+}
+
+.my-words h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* -------------------------
+   SAVED WORD CARD
+------------------------- */
+
+.saved-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.saved-card h3 {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.saved-card button {
+    background-color: #f5dede;
+    flex-shrink: 0;
+}
+
+.saved-card button:hover {
+    background-color: #edcaca;
+}
+
+.saved-word-name {
+    cursor: pointer;
+}
+
+.saved-word-name:hover {
+    color: #6c9b68;
+}
+
+
+/* -------------------------
+   PROGRESS
+------------------------- */
+
+.progress {
+    width: 500px;
+    max-width: calc(100% - 30px);
+    margin: 60px auto;
+    text-align: center;
+}
+
+.progress h2 {
+    margin-bottom: 25px;
+}
+
+.progress-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.progress-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.progress-card h3 {
+    margin-bottom: 10px;
+}
+
+.progress-card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    color: #6c9b68;
+}
+
+
+/* -------------------------
+   NOTIFICATION
+------------------------- */
+
+.notification-section {
+    text-align: center;
+    margin: 20px auto 40px;
+    padding: 0 15px;
+}
+
+#notificationBtn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #8bc34a;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#notificationBtn:hover {
+    background: #689f38;
+}
+
+
+/* -------------------------
+   QUIZ
+------------------------- */
+
+.quiz-container {
+    width: 500px;
+    max-width: calc(100% - 30px);
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.quiz-container h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.quiz-container > p {
+    color: #789078;
+    margin-bottom: 30px;
+}
+
+
+/* -------------------------
+   QUIZ OPTIONS
+------------------------- */
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.quiz-option {
+    width: 100%;
+    padding: 15px;
+    background-color: #f5f9f2;
+    color: #263326;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: left;
+}
+
+.quiz-option:hover {
+    background-color: #e8f1e4;
+    border-color: #b8d2ae;
+}
+
+.quiz-option:disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+
+/* -------------------------
+   QUIZ RESULT
+------------------------- */
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+
+/* -------------------------
+   NEXT BUTTON
+------------------------- */
+
+#nextButton {
+    background-color: #dcebd6;
+    color: #263326;
+    margin-top: 10px;
+}
+
+#nextButton:hover {
+    background-color: #c9dfc1;
+}
+
+#nextButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* -------------------------
+   SCORE
+------------------------- */
+
+#scoreContainer {
+    display: none;
+}
+
+#scoreContainer h2 {
+    font-size: 30px;
+}
+
+#score {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+#restartButton {
+    background-color: #dcebd6;
+    color: #263326;
+}
+
+#restartButton:hover {
+    background-color: #c9dfc1;
+}
+
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media (max-width: 650px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 18px 15px;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav h2 {
+        font-size: 22px;
+    }
+
+    nav div {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 45px 15px 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+
+    /* Word card */
+
+    .word-card {
+        width: auto;
+        max-width: calc(100% - 30px);
+        padding: 25px 18px;
+    }
+
+    .word-card h1 {
+        font-size: 32px;
+    }
+
+
+    /* Buttons */
+
+    button {
+        font-size: 14px;
+        padding: 11px 18px;
+    }
+
+
+    /* Previous / Next */
+
+    .word-navigation {
+        gap: 10px;
+    }
+
+    .word-navigation button {
+        flex: 1;
+    }
+
+
+    /* Saved words */
+
+    .my-words {
+        width: auto;
+        max-width: calc(100% - 30px);
+    }
+
+    .saved-card {
+        padding: 15px;
+        align-items: center;
+    }
+
+    .saved-card h3 {
+        font-size: 16px;
+    }
+
+    .saved-card button {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+
+    /* Progress */
+
+    .progress {
+        width: auto;
+        max-width: calc(100% - 30px);
+    }
+
+    .progress-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Quiz */
+
+    .quiz-container {
+        width: auto;
+        max-width: calc(100% - 30px);
+        padding: 25px 18px;
+        margin: 30px auto;
+    }
+
+    .quiz-container h1 {
+        font-size: 28px;
+    }
+
+    .quiz-option {
+        font-size: 14px;
+    }
+
+
+    /* Notification */
+
+    #notificationBtn {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+
+/* =================================================
+   VERY SMALL PHONES
+================================================= */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .word-card h1 {
+        font-size: 28px;
+    }
+
+    .word-navigation {
+        flex-direction: column;
+    }
+
+    .saved-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .saved-card button {
+        width: 100%;
+    }
+}

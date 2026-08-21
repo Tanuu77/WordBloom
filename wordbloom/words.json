@@ -1,0 +1,461 @@
+[
+    {
+        "word": "Serendipity",
+        "meaning": "The occurrence of something good or useful by chance.",
+        "example": "Meeting my old friend at the airport was pure serendipity.",
+        "pronunciation": "ser-en-DIP-i-tee",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Daily Life"
+    },
+    {
+        "word": "Resilient",
+        "meaning": "Able to recover quickly from difficulties.",
+        "example": "She remained resilient during difficult times.",
+        "pronunciation": "ri-ZIL-yuhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Personality"
+    },
+    {
+        "word": "Eloquent",
+        "meaning": "Fluent or persuasive in speaking or writing.",
+        "example": "He gave an eloquent speech at the event.",
+        "pronunciation": "EL-uh-kwuhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Advanced",
+        "category": "Communication"
+    },
+    {
+        "word": "Curious",
+        "meaning": "Eager to learn or know something.",
+        "example": "The curious student asked many questions.",
+        "pronunciation": "KYUR-ee-us",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Abundant",
+        "meaning": "Existing in large quantities; plentiful.",
+        "example": "The garden had an abundant supply of flowers.",
+        "pronunciation": "uh-BUN-duhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "General"
+    },
+    {
+        "word": "Gratitude",
+        "meaning": "The feeling of being thankful.",
+        "example": "She expressed her gratitude for the support.",
+        "pronunciation": "GRAT-i-tood",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Emotions"
+    },
+    {
+        "word": "Vivid",
+        "meaning": "Producing strong and clear images in the mind.",
+        "example": "He gave a vivid description of his journey.",
+        "pronunciation": "VIV-id",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Communication"
+    },
+    {
+        "word": "Diligent",
+        "meaning": "Showing careful and persistent effort.",
+        "example": "She is a diligent student who studies every day.",
+        "pronunciation": "DIL-i-juhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Personality"
+    },
+    {
+        "word": "Serene",
+        "meaning": "Calm, peaceful, and untroubled.",
+        "example": "The lake looked beautiful and serene.",
+        "pronunciation": "suh-REEN",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Emotions"
+    },
+    {
+        "word": "Adapt",
+        "meaning": "To adjust to new conditions.",
+        "example": "Students must adapt to new learning methods.",
+        "pronunciation": "uh-DAPT",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Growth"
+    },
+    {
+        "word": "Ambitious",
+        "meaning": "Having a strong desire to succeed.",
+        "example": "She is ambitious and works hard toward her goals.",
+        "pronunciation": "am-BISH-us",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Personality"
+    },
+    {
+        "word": "Compassion",
+        "meaning": "Sympathy and concern for someone who is suffering.",
+        "example": "She showed compassion toward the injured animal.",
+        "pronunciation": "kuhm-PASH-un",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Emotions"
+    },
+    {
+        "word": "Meticulous",
+        "meaning": "Very careful and precise about details.",
+        "example": "He was meticulous when checking the report.",
+        "pronunciation": "muh-TIK-yuh-lus",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Advanced",
+        "category": "Personality"
+    },
+    {
+        "word": "Nostalgia",
+        "meaning": "A sentimental feeling about the past.",
+        "example": "The old song filled her with nostalgia.",
+        "pronunciation": "nos-TAL-juh",
+        "partOfSpeech": "Noun",
+        "difficulty": "Advanced",
+        "category": "Emotions"
+    },
+    {
+        "word": "Benevolent",
+        "meaning": "Kind and generous.",
+        "example": "The benevolent woman donated money to the school.",
+        "pronunciation": "buh-NEV-uh-luhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Advanced",
+        "category": "Personality"
+    },
+    {
+        "word": "Courage",
+        "meaning": "The ability to face fear or difficulty.",
+        "example": "It took courage to speak in front of everyone.",
+        "pronunciation": "KUR-ij",
+        "partOfSpeech": "Noun",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Optimistic",
+        "meaning": "Having a positive attitude about the future.",
+        "example": "She remained optimistic about her results.",
+        "pronunciation": "op-tuh-MIS-tik",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Personality"
+    },
+    {
+        "word": "Persistent",
+        "meaning": "Continuing firmly despite difficulties.",
+        "example": "His persistent efforts finally paid off.",
+        "pronunciation": "pur-SIS-tuhnt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Growth"
+    },
+    {
+        "word": "Innovative",
+        "meaning": "Introducing new ideas or methods.",
+        "example": "The company developed an innovative solution.",
+        "pronunciation": "IN-uh-vay-tiv",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Technology"
+    },
+    {
+        "word": "Efficient",
+        "meaning": "Working well without wasting time or resources.",
+        "example": "She found an efficient way to complete the task.",
+        "pronunciation": "ih-FISH-unt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Work"
+    },
+    {
+        "word": "Versatile",
+        "meaning": "Able to adapt to many different uses or activities.",
+        "example": "Python is a versatile programming language.",
+        "pronunciation": "VUR-suh-tile",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Advanced",
+        "category": "Technology"
+    },
+    {
+        "word": "Collaborate",
+        "meaning": "To work together with others.",
+        "example": "The students collaborated on the project.",
+        "pronunciation": "kuh-LAB-uh-rayt",
+        "partOfSpeech": "Verb",
+        "difficulty": "Intermediate",
+        "category": "Work"
+    },
+    {
+        "word": "Perspective",
+        "meaning": "A particular way of viewing something.",
+        "example": "Travel can give you a new perspective on life.",
+        "pronunciation": "per-SPEK-tiv",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "General"
+    },
+    {
+        "word": "Consequence",
+        "meaning": "A result or effect of an action.",
+        "example": "Every decision has a consequence.",
+        "pronunciation": "KON-si-kwens",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "General"
+    },
+    {
+        "word": "Appreciate",
+        "meaning": "To recognize the value or importance of something.",
+        "example": "I really appreciate your help.",
+        "pronunciation": "uh-PREE-shee-ayt",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Communication"
+    },
+    {
+        "word": "Humble",
+        "meaning": "Having a modest view of one's importance.",
+        "example": "Despite his success, he remained humble.",
+        "pronunciation": "HUM-bul",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Empathy",
+        "meaning": "The ability to understand another person's feelings.",
+        "example": "Good leaders should show empathy toward their team.",
+        "pronunciation": "EM-puh-thee",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Emotions"
+    },
+    {
+        "word": "Integrity",
+        "meaning": "Being honest and having strong moral principles.",
+        "example": "She is respected for her integrity.",
+        "pronunciation": "in-TEG-ri-tee",
+        "partOfSpeech": "Noun",
+        "difficulty": "Advanced",
+        "category": "Personality"
+    },
+    {
+        "word": "Sincere",
+        "meaning": "Genuine and honest in feelings or expression.",
+        "example": "He gave her a sincere apology.",
+        "pronunciation": "sin-SEER",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Intermediate",
+        "category": "Communication"
+    },
+    {
+        "word": "Fragile",
+        "meaning": "Easily broken or damaged.",
+        "example": "Be careful because the glass is fragile.",
+        "pronunciation": "FRAJ-ul",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "General"
+    },
+    {
+        "word": "Reliable",
+        "meaning": "Able to be trusted or depended upon.",
+        "example": "She is a reliable friend.",
+        "pronunciation": "ri-LY-uh-bul",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Confident",
+        "meaning": "Feeling sure about one's abilities or decisions.",
+        "example": "She felt confident before the interview.",
+        "pronunciation": "KON-fi-dunt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Proactive",
+        "meaning": "Taking action before problems occur.",
+        "example": "A proactive student prepares before the exam.",
+        "pronunciation": "proh-AK-tiv",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Advanced",
+        "category": "Growth"
+    },
+    {
+        "word": "Prioritize",
+        "meaning": "To decide what is most important and do it first.",
+        "example": "You should prioritize your important tasks.",
+        "pronunciation": "pry-OR-i-tize",
+        "partOfSpeech": "Verb",
+        "difficulty": "Intermediate",
+        "category": "Work"
+    },
+    {
+        "word": "Accomplish",
+        "meaning": "To successfully complete something.",
+        "example": "She accomplished her goal after months of effort.",
+        "pronunciation": "uh-KOM-plish",
+        "partOfSpeech": "Verb",
+        "difficulty": "Intermediate",
+        "category": "Growth"
+    },
+    {
+        "word": "Motivate",
+        "meaning": "To give someone a reason or desire to act.",
+        "example": "Her success motivated me to work harder.",
+        "pronunciation": "MOH-tuh-vayt",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Growth"
+    },
+    {
+        "word": "Determine",
+        "meaning": "To decide or establish something.",
+        "example": "We need to determine the best solution.",
+        "pronunciation": "di-TUR-min",
+        "partOfSpeech": "Verb",
+        "difficulty": "Intermediate",
+        "category": "General"
+    },
+    {
+        "word": "Enhance",
+        "meaning": "To improve the quality or value of something.",
+        "example": "Reading can enhance your vocabulary.",
+        "pronunciation": "en-HANS",
+        "partOfSpeech": "Verb",
+        "difficulty": "Intermediate",
+        "category": "Growth"
+    },
+    {
+        "word": "Accurate",
+        "meaning": "Correct and free from mistakes.",
+        "example": "Make sure the information is accurate.",
+        "pronunciation": "AK-yuh-rut",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "General"
+    },
+    {
+        "word": "Essential",
+        "meaning": "Absolutely necessary or very important.",
+        "example": "Sleep is essential for good health.",
+        "pronunciation": "uh-SEN-shul",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "General"
+    },
+    {
+        "word": "Flexible",
+        "meaning": "Able to change or adapt easily.",
+        "example": "You need to be flexible when plans change.",
+        "pronunciation": "FLEK-suh-bul",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Growth"
+    },
+    {
+        "word": "Generous",
+        "meaning": "Willing to give or share freely.",
+        "example": "She was generous with her time.",
+        "pronunciation": "JEN-uh-rus",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Brilliant",
+        "meaning": "Extremely clever, talented, or impressive.",
+        "example": "She came up with a brilliant idea.",
+        "pronunciation": "BRIL-yunt",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "Personality"
+    },
+    {
+        "word": "Unique",
+        "meaning": "Being the only one of its kind.",
+        "example": "Everyone has a unique way of learning.",
+        "pronunciation": "yoo-NEEK",
+        "partOfSpeech": "Adjective",
+        "difficulty": "Beginner",
+        "category": "General"
+    },
+    {
+        "word": "Explore",
+        "meaning": "To travel through or investigate something.",
+        "example": "She loves to explore new places.",
+        "pronunciation": "ik-SPLOR",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Daily Life"
+    },
+    {
+        "word": "Inspire",
+        "meaning": "To encourage someone to do or feel something.",
+        "example": "Her story inspired many students.",
+        "pronunciation": "in-SPY-er",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Growth"
+    },
+    {
+        "word": "Achieve",
+        "meaning": "To successfully reach a goal.",
+        "example": "Hard work helps you achieve your goals.",
+        "pronunciation": "uh-CHEEV",
+        "partOfSpeech": "Verb",
+        "difficulty": "Beginner",
+        "category": "Growth"
+    },
+    {
+        "word": "Knowledge",
+        "meaning": "Information and understanding gained through learning.",
+        "example": "Knowledge grows when you share it.",
+        "pronunciation": "NOL-ij",
+        "partOfSpeech": "Noun",
+        "difficulty": "Beginner",
+        "category": "Education"
+    },
+    {
+        "word": "Wisdom",
+        "meaning": "The ability to make good decisions based on experience.",
+        "example": "Her wisdom helped me make the right decision.",
+        "pronunciation": "WIZ-dum",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Education"
+    },
+    {
+        "word": "Opportunity",
+        "meaning": "A favorable chance to do something.",
+        "example": "This internship is a great opportunity.",
+        "pronunciation": "op-er-TOO-nuh-tee",
+        "partOfSpeech": "Noun",
+        "difficulty": "Beginner",
+        "category": "Career"
+    },
+    {
+        "word": "Potential",
+        "meaning": "Having the possibility of developing or succeeding.",
+        "example": "She has great potential as a programmer.",
+        "pronunciation": "puh-TEN-shul",
+        "partOfSpeech": "Noun",
+        "difficulty": "Intermediate",
+        "category": "Career"
+    }
+]
